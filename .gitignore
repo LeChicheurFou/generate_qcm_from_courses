@@ -205,3 +205,11 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+.env
+__pycache__/
+*.pyc
+*.pdf
+.DS_Store
+generate_qcm_from_courses_env
+.streamlit/config.toml
